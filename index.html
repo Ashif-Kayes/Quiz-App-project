@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="quiz">
+        <div class="img">
+            <img src="img/undraw_questions_re_1fy7.svg" alt="">
+        </div>
+        <div class="text">
+            <h3>Quiz App With Fixed Time</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est quam minus doloribus maiores iusto ratione odit in placeat aliquid incidunt tempore voluptatum consequuntur</p>
+            <h3>Quiz App With Fixed Time</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias, eveniet!</p>
+
+        </div>
+        <div class="btn">
+            <button>Start Quiz</button>
+        </div>
+    </div> 
+    <div class="rules">
+        <div class="title">
+            Some Rules Of This Quiz
+            </div>
+            <div class="list">
+            <ol>
+                <li>You will have only <span style="color:blue"> 15 seconds</span> per question.</li>
+
+                <li>Once you select one answer it can't be undone.</li>
+
+                <li>You can't select any option once time goes off.</li>
+
+                <li>You can't exit from the quiz while you're playing.</li>
+
+                <li>You'll get points on basis of your correct answers.</li>
+                
+            </ol>
+        </div>
+        <div class="buttons">
+            <button class="btn1">Exit Quiz</button>
+            <button class="btn2">Continue</button>
+        </div>
+
+    </div> 
+    <div class="question">
+        <header class="header">
+            <div class="title1">Start Exam</div>
+            <div class="time-section">
+                <div class="timecount">
+                    <div class="timeleft">Time Left</div>
+                    <div class="second">15</div>
+                </div>
+                <div class="timeline"></div> <!-- Move the timeline below timecount -->
+            </div>
+        </header>
+        
+        <div class="section">
+            <div class="txt">
+                 <!--<span >1. What Does HTML Stand For?</span>--> 
+                </div>
+            <div class="myoption">
+                <div class="option">
+                   <!-- <span>Hyper Text Multiple Language</span>
+                    <i class="fa-solid fa-xmark"></i> -->
+                </div>
+                <div class="option">
+                   <!-- <span>Hyper Text Markup Language</span>
+                    <i class="fa-solid fa-check"></i> -->
+                </div>
+                <div class="option">
+                   <!-- <span>Hyper Text Multi Language</span>
+                    <i class="fa-solid fa-xmark"></i> -->
+                </div>
+                <div class="option">
+                   <!-- <span>Hyper Text Medium Language</span>
+                    <i class="fa-solid fa-xmark"></i> -->
+                </div>
+            </div>
+        </div>
+        <footer>
+            <div class="total">
+                <p>1 of 5 Questions</p>
+            </div>
+            
+                <button class="nextbtn">Next Question</button>
+            
+            
+        </footer>
+    </div> 
+    <div class="resultbox">
+        <div class="resultimg">
+            <img src="undraw_winners_re_wr1l.svg">
+        </div>
+        <div class="complete">You Have Finished This Exam</div>
+        <div class="score"><span>Carry On You Got <p>0</p>Out of <p>5</p> </span></div>
+        <div class="btns">
+            <button class="restart1">Replay</button>
+            <button class="restart2">Quit Quiz</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="question.js"></script>
+</body>
+</html>
