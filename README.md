@@ -71,9 +71,4 @@ Then open:
 - **Update styling**: Tweak colors, fonts, and layout in `style.css`.
 - **Change images**: Replace files in `img/` and update the `src` in `index.html`.
 
-## Deployment
 
-- You can host this project easily using **GitHub Pages**:
-  - Push the project to a GitHub repository.
-  - In the repository settings, enable GitHub Pages and set the source branch to `main`/`master` with root folder.
-  - After publishing, your quiz will be available at your GitHub Pages URL.
